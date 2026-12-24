@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Figtree:wght@400;700&display=swap');
+
+/* Change colors here; every page uses them */
+:root{--ink:#17191f;--muted:#4c4f58;--accent:#8c2f39;--line:#e4dbcb;--paper:#fffdf8;--tint:#f4e3bd;
+  --indigo:#22365c;--leaf:#2f6150;--turmeric:#e3a82b;--clay:#a94e2a}
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.65 Figtree,sans-serif}
+a{color:var(--accent)}
+.container{max-width:1080px;margin:0 auto;padding:24px 32px}
+h1,h2,h3,.entry-head span:first-child{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.15}
+
+/* Header and navigation */
+header{border-bottom:1px solid var(--line)}
+.header-row,nav{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.site-name{font-size:30px}
+.site-subtext,.contact-line,.site-tagline{font-size:13px;color:var(--muted)}
+.nav-btn{color:var(--ink);text-decoration:none;padding:8px 0;border-bottom:2px solid transparent}
+.nav-btn:hover,.nav-btn.active{border-color:var(--accent)}
+
+/* Home hero */
+.hero{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding:72px 0}
+.hero>div{flex:1 1 320px}
+.hero h2{font-size:clamp(42px,6vw,68px);margin-bottom:24px}
+.art{aspect-ratio:4/5;background:var(--tint);display:flex;align-items:center;justify-content:center;color:var(--muted)}
+.art img{width:100%;height:100%;object-fit:cover}
+
+/* Sections and entries */
+.section,.intro-section{padding:56px 0;border-bottom:1px solid var(--line)}
+.section:last-child{border:0}
+.section-title,.intro-section h2{font-size:38px;margin-bottom:24px}
+.section>p,.intro-section p{max-width:680px;margin-bottom:16px}
+.entry{padding:24px 0;border-top:1px solid var(--line)}
+.entry-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline}
+.entry-head span:first-child{font-size:26px}
+.entry-head span+span{color:var(--accent);font-size:14px}
+.entry-sub{color:var(--muted);max-width:720px;margin-top:8px}
+ul{padding-left:20px;margin:12px 0}
+
+/* Tags and buttons */
+.stat-card{display:inline-block;border:1px solid var(--line);padding:4px 14px;margin:8px 6px 0 0;font-size:14px;border-radius:99px}
+.button{display:inline-block;margin:16px 10px 0 0;padding:10px 22px;background:var(--ink);border:1px solid var(--ink);color:#fff;text-decoration:none}
+.button:hover{background:var(--accent);border-color:var(--accent)}
+.button.secondary{background:transparent;color:var(--ink)}
+.button.secondary:hover{color:#fff;background:var(--accent)}
+
+/* Images, footer, lab pop-up */
+img{max-width:100%}
+.project-preview{margin-top:16px;border:1px solid var(--line)}
+.project-preview img{display:block;width:100%}
+.preview-label{padding:8px 14px;font-size:14px}
+.image-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.profile-image{display:block;max-width:300px;margin:20px auto}
+footer{border-top:1px solid var(--line);text-align:center}
+.modal-backdrop{position:fixed;inset:0;background:rgba(23,25,31,.6);display:none;align-items:center;justify-content:center;padding:20px}
+.modal{background:var(--paper);padding:32px;max-width:540px;width:100%}
+
+/* Color accents */
+header{border-top:8px solid var(--turmeric);border-bottom:0;background:var(--indigo);color:#fff}
+header .site-subtext,header .contact-line{color:#dbe1ee}
+header a,header .nav-btn{color:#fff}
+.nav-btn:hover,.nav-btn.active{border-color:var(--turmeric)}
+.hero h2,.section-title,.intro-section h2{color:var(--indigo)}
+.section-title::after,.intro-section h2::after{content:"";display:block;width:56px;height:5px;margin-top:8px;background:var(--clay)}
+.art{background:var(--turmeric);color:var(--ink);border-radius:999px 999px 0 0}
+.entry{background:#e7efe6;border:0;border-left:6px solid var(--leaf);padding:24px;margin-bottom:16px}
+.entry:nth-of-type(3n+2){background:#f8ecd0;border-color:var(--turmeric)}
+.entry:nth-of-type(3n){background:#f6e3da;border-color:var(--clay)}
+.entry-head span+span{color:var(--accent);font-weight:700}
+.stat-card{border:0;color:#fff;background:var(--indigo)}
+.stat-card.emerald{background:var(--leaf)}
+.stat-card.ruby{background:var(--accent)}
+.stat-card.gold{background:var(--turmeric);color:var(--ink)}
+.button{background:var(--accent);border-color:var(--accent)}
+.button:hover{background:var(--indigo);border-color:var(--indigo)}
+.button.secondary:hover{background:var(--indigo)}
+footer{background:var(--indigo);border-top:8px solid var(--turmeric);color:#fff}
+footer a{color:#fff}
+
+/* Design process and proposal drop-downs */
+details{margin-top:16px}
+summary{cursor:pointer;font-weight:700;color:var(--indigo)}
+details h4{margin-top:16px}
+.todo{color:var(--muted);border:1px dashed var(--muted);padding:10px 14px;margin-top:6px}
